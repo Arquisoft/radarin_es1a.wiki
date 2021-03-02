@@ -10,7 +10,12 @@ En esta reunión se discutió que partes estaban sin realizar en la documentaci�
 También empezamos a hablar sobre como nos vamos a repartir el trabajo en lo referente a la programación, en concreto se consideró trabajar en grupos de 2 y 3 personas.
 Por otro lado se habló también sobre que datos debemos guardar en el Pod y en la base de datos, también hablamos del "hello world" en Solid.
 
-Para la próxima reunión se harán proyectos de ejemplo con el fin de aprender.
+
+Se tomó la decisión de que los commits y las issues se harán en inglés.
+
+Los nombres de las actas seguirán un formato. https://github.com/Arquisoft/radarin_es1a/issues/27
+
+Para la próxima reunión se harán proyectos de ejemplo con el fin de aprender: https://github.com/Arquisoft/radarin_es1a/issues/28
 
 Victoria, Alba, y Kevin se encargarán del mapa. 
 
