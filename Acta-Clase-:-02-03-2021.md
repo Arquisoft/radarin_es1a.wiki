@@ -13,15 +13,14 @@ Por otro lado se habló también sobre que datos debemos guardar en el Pod y en 
 
 Se tomó la decisión de que los commits y las issues se harán en inglés.
 
-Los nombres de las actas seguirán un formato. https://github.com/Arquisoft/radarin_es1a/issues/27
+Los nombres de las actas seguirán un formato: https://github.com/Arquisoft/radarin_es1a/issues/27
 
 Para la próxima reunión se harán proyectos de ejemplo con el fin de aprender: https://github.com/Arquisoft/radarin_es1a/issues/28
 
-Victoria, Alba, y Kevin se encargarán del mapa. 
+Victoria, Alba, y Kevin se encargarán del mapa: https://github.com/Arquisoft/radarin_es1a/issues/30
 
-Taso y Miguel se encargarán de la lista de amigos.
+Taso y Miguel se encargarán de la lista de amigos: https://github.com/Arquisoft/radarin_es1a/issues/29
 
-Ismael y Daniel se encargarán del login.
-
+Ismael y Daniel se encargarán del login:https://github.com/Arquisoft/radarin_es1a/issues/31
 
 
