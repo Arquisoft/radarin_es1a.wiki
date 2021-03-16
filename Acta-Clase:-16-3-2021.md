@@ -11,8 +11,10 @@ Dividimos los trabajos que quedan:
 * Gestión de usuarios en el mapa, mostrar los usuarios a menos de x distancia.
 * Integración con la lista de amigos del POD.
 * Desplegar en Heroku.
+* Pruebas unitarias.
 
 Opcionales:
-* Lista de mejores amigos
+* Añadir y eliminar amigos del POD.
+* Lista de mejores amigos.
 * Modificación del radio de Búsqueda.
 * Pagina de inicio.
