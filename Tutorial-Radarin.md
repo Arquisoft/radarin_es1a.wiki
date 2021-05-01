@@ -8,7 +8,7 @@ Si desplegamos el menú lateral podremos ver tres opciones:
 * **Creators**: una página de información sobre nosotros, con algunos links al repositorio y a nuestras respectivas cuentas de GitHub y Solid
 * **Sign in**: nos redirige a la pantalla de inicio de sesión, también nos permite crear una cuenta si no tenemos. Una vez que iniciemos sesión nos redirige automáticamente a Radarin.
 
-![Página de inicio](img/Welcome.PNG) ![Menú Lateral](img/WelcomeMenu.PNG) ![Creators](img/Creators.PNG)
+![Página de inicio](../img/Welcome.PNG) ![Menú Lateral](img/WelcomeMenu.PNG) ![Creators](img/Creators.PNG)
 
 ## Iniciar Sesión
 Ya que nuestra aplicación se basa en el almacenamiento de datos en Solid, deberemos iniciar sesión utilizando una cuenta de un Proveedor de PODs. En este caso ofrecemos la posibilidad de usar Inrupt o Solid Community. Podemos iniciar sesión introduciendo la url de nuestro webId en dicho proveedor, o si hacemos click en _Log in with Provider_ podremos escoger el proveedor y nos redirigirá su página de log in correspondiente.
